@@ -1,0 +1,25 @@
+{
+  "name": "sitelas",
+  "displayName": "Sitelas",
+  "version": "1.0.0",
+  "description": "Build, edit and publish real websites from the conversation. Describe a site and Sitelas designs, writes, hosts and publishes it on your approval, then helps you edit it, answer its contact-form messages and connect your own domain.",
+  "author": {
+    "name": "Code Axiom LLC",
+    "email": "contact@sitelas.com",
+    "url": "https://sitelas.com"
+  },
+  "homepage": "https://sitelas.com",
+  "repository": "https://github.com/sitelas-hq/sitelas-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "website builder",
+    "landing page",
+    "portfolio",
+    "publishing",
+    "forms",
+    "custom domain",
+    "seo"
+  ],
+  "privacyPolicyUrl": "https://sitelas.com/privacy"
+}
