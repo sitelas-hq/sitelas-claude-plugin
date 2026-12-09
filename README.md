@@ -1,6 +1,6 @@
 # Sitelas for Claude
 
-![Sitelas](assets/icon.png)
+![Sitelas](.claude-plugin/icon.png)
 
 Build, edit and publish real websites from Claude. [Sitelas](https://sitelas.com) is
 the website builder for AI agents: describe a site, review it on a private preview
