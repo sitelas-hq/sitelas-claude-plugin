@@ -21,5 +21,8 @@
     "custom domain",
     "seo"
   ],
-  "privacyPolicyUrl": "https://sitelas.com/privacy"
+  "privacyPolicyUrl": "https://sitelas.com/privacy",
+  "supportUrl": "https://sitelas.com/docs/trust#support",
+  "documentationUrl": "https://sitelas.com/docs/agents",
+  "termsOfServiceUrl": "https://sitelas.com/terms"
 }
