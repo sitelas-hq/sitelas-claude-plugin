@@ -18,6 +18,28 @@ It bundles the Sitelas connector with five skills that tell Claude how to use it
 
 > Build a warm, hand-made one-page website for my bike repair shop, with opening hours and a contact form.
 
+### Or add the Sitelas marketplace
+
+This repository is also a plugin marketplace that lists both Sitelas plugins: this one,
+and **Business Websites by Sitelas** for local trades and services.
+
+- **Claude (web, desktop):** on the plugins page, choose **Add marketplace** and enter
+  `sitelas-hq/sitelas-claude-plugin`.
+- **Claude Code:**
+
+  ```
+  /plugin install sitelas --marketplace sitelas-hq/sitelas-claude-plugin
+  ```
+
+  or, for the business plugin:
+
+  ```
+  /plugin marketplace add sitelas-hq/sitelas-claude-plugin
+  /plugin install sitelas-business-websites@sitelas
+  ```
+
+Install one of the two: both connect the same Sitelas account.
+
 ## What's inside
 
 **Connector.** `.mcp.json` points Claude at the Sitelas MCP server,
