@@ -1,4 +1,4 @@
-# Sitelas for Claude
+# Website Builder by Sitelas
 
 ![Sitelas](.claude-plugin/icon.png)
 
@@ -11,7 +11,7 @@ It bundles the Sitelas connector with five skills that tell Claude how to use it
 
 ## Install and connect
 
-1. Add the Sitelas plugin from the plugins page in Claude (or `/plugin` in Claude Code).
+1. Add **Website Builder by Sitelas** from the plugins page in Claude (or `/plugin` in Claude Code).
 2. On the plugin's page, connect **Sitelas** under Connectors and sign in to Sitelas
    (free). Approve access in the browser window that opens.
 3. Ask Claude, for example:

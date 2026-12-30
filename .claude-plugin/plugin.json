@@ -1,8 +1,8 @@
 {
   "name": "sitelas",
-  "displayName": "Sitelas",
-  "version": "1.0.0",
-  "description": "Build, edit and publish real websites from the conversation. Describe a site and Sitelas designs, writes, hosts and publishes it on your approval, then helps you edit it, answer its contact-form messages and connect your own domain.",
+  "displayName": "Website Builder by Sitelas",
+  "version": "1.1.0",
+  "description": "The website builder for AI agents. Build, edit and publish a real website or landing page from the conversation: describe a small business site, portfolio, event or waitlist, and Sitelas designs, writes and hosts it, and publishes on your approval. Then edit it by chat, answer its contact-form messages and connect your own domain.",
   "author": {
     "name": "Code Axiom LLC",
     "email": "contact@sitelas.com",
@@ -19,7 +19,9 @@
     "publishing",
     "forms",
     "custom domain",
-    "seo"
+    "seo",
+    "small business website",
+    "waitlist"
   ],
   "privacyPolicyUrl": "https://sitelas.com/privacy",
   "supportUrl": "https://sitelas.com/docs/trust#support",
